@@ -1,0 +1,14 @@
+{
+  "name": "phlebguide-clinical-excellence",
+  "version": "1.0.0",
+  "description": "PhlebGuide - Clinical Excellence in Phlebotomy Education",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "build": "echo 'Building...'",
+    "test": "echo 'Testing...'"
+  },
+  "keywords": ["phlebotomy", "medical", "education", "clinical", "healthcare"],
+  "author": "Gull-Stack",
+  "license": "MIT"
+}
